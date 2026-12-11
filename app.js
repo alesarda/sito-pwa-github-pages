@@ -1,10 +1,13 @@
+
+let statoRete;
+
 function aggiornaStatoConnessione() {
     statoRete.textContent = navigator.onLine
         ? 'Connessione attiva (online)'
         : 'Modalita offline (risorse servite dalla cache)';
 }
 let btnAzione=document.getElementById("btn-azione");
-btnAzione.addEventListener('onclick', () => {
+btnAzione.addEventListener('click', () => {
     statoRete.textContent = 'Azione eseguita correttamente anche in PWA!';
 });
 
