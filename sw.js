@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pwa-lab-v5';
+const CACHE_NAME = 'pwa-lab-v6';
 const ASSETS_TO_CACHE = [
     './',
     './index.html',
